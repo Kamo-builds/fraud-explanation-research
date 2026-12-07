@@ -1,0 +1,107 @@
+{
+  "analysis_date": "2026-11-05",
+  "status": "post-study descriptive verification and sensitivity; not prespecified confirmatory analysis",
+  "prediction_recalculation": {
+    "forest": {
+      "average_precision": 0.054618641509492714,
+      "roc_auc": 0.732432290133028,
+      "brier": 0.13375270829959973,
+      "tn": 198107,
+      "fp": 4026,
+      "fn": 2467,
+      "tp": 411
+    },
+    "logistic": {
+      "average_precision": 0.05562803751257268,
+      "roc_auc": 0.7363441842712721,
+      "brier": 0.17954577740621705,
+      "tn": 198019,
+      "fp": 4114,
+      "fn": 2451,
+      "tp": 427
+    }
+  },
+  "primary_bootstrap_reproduced": true,
+  "all_source_medians_reproduced": true,
+  "distance_acceptance_verified": true,
+  "common_cohort": [
+    {
+      "label": 0,
+      "radius_id": 0,
+      "sources": 14,
+      "mean_difference": -0.033443614606084394,
+      "mean_observed_l1": 0.2477139746103962,
+      "mean_independent_l1": 0.21427036000431182,
+      "mean_observed_distance": 0.5757608966230864
+    },
+    {
+      "label": 0,
+      "radius_id": 1,
+      "sources": 14,
+      "mean_difference": -0.033547070121160254,
+      "mean_observed_l1": 0.2477139746103962,
+      "mean_independent_l1": 0.21416690448923595,
+      "mean_observed_distance": 0.5757608966230864
+    },
+    {
+      "label": 0,
+      "radius_id": 2,
+      "sources": 14,
+      "mean_difference": -0.006768501657166639,
+      "mean_observed_l1": 0.2477139746103962,
+      "mean_independent_l1": 0.24094547295322952,
+      "mean_observed_distance": 0.5757608966230864
+    },
+    {
+      "label": 1,
+      "radius_id": 0,
+      "sources": 8,
+      "mean_difference": 0.02890998156815045,
+      "mean_observed_l1": 0.36269121892105305,
+      "mean_independent_l1": 0.3916012004892035,
+      "mean_observed_distance": 0.6221668081644329
+    },
+    {
+      "label": 1,
+      "radius_id": 1,
+      "sources": 8,
+      "mean_difference": 0.026750949104377475,
+      "mean_observed_l1": 0.36269121892105305,
+      "mean_independent_l1": 0.3894421680254305,
+      "mean_observed_distance": 0.6221668081644329
+    },
+    {
+      "label": 1,
+      "radius_id": 2,
+      "sources": 8,
+      "mean_difference": 0.04331828659602807,
+      "mean_observed_l1": 0.36269121892105305,
+      "mean_independent_l1": 0.40600950551708115,
+      "mean_observed_distance": 0.6221668081644329
+    }
+  ],
+  "primary_leave_one_out": [
+    {
+      "label": 0,
+      "sources": 45,
+      "negative_sources": 27,
+      "positive_sources": 18,
+      "leave_one_out_mean_min": -0.04371655434767147,
+      "leave_one_out_mean_max": -0.03050693617300467
+    },
+    {
+      "label": 1,
+      "sources": 29,
+      "negative_sources": 14,
+      "positive_sources": 15,
+      "leave_one_out_mean_min": 0.010887699344144899,
+      "leave_one_out_mean_max": 0.03783893706033747
+    }
+  ],
+  "input_sha256": {
+    "audit_sources.csv": "d9826f6850e84a783ae9daaf4442f660a9878062521bdb44b9c46608bfcf516b",
+    "audit_neighbours.csv": "c526785e074363073281b798d73af602ffc3969b8b1ae9f852aa0de9c1f6833f",
+    "prediction_results.json": "5fd4d6660a5c4e79d86d47598d54bcc8c00c784681ff2b91ff6b10e120f9fbf6",
+    "audit_summary.json": "2a39418d39404548d995ee4577bce8d9caa3dcc43ec7493a596fe2a6fefd8a21"
+  }
+}

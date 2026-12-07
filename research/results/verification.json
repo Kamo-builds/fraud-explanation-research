@@ -1,0 +1,9 @@
+{
+  "maximum_attribution_reconstruction_error": 2.9976021664879227e-15,
+  "explained_outputs": 3290,
+  "constant_attribution_change": 0.0,
+  "constant_explanation_max_reconstruction_error": 0.44095907607690227,
+  "complete_source_rows": 1200,
+  "expected_source_rows": 1200,
+  "elapsed_seconds": 86.95323329999883
+}

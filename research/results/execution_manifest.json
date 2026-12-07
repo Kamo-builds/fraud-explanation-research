@@ -1,0 +1,29 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "protocol_sha256": "1bca86ae460c7e73f377f9994d64dc8b26513f9a2a11cbceb9043fa44141ffd0",
+  "script_sha256": "54f280f458cc7c2eb553e7cdca4b45159abdb696095b86e0ad6eae53b028dc1e",
+  "data_sha256": "7bf10a37ce07e72e14c1b09e5efee3d27261baff4facc7da767b0474dcf9b809",
+  "radii": [
+    0.8025652399367063,
+    1.1277172426575515,
+    1.453074663863784
+  ],
+  "training_rows": 150000,
+  "reference_rows": 30000,
+  "model_features": [
+    "name_email_similarity",
+    "credit_risk_score",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "zip_count_4w",
+    "bank_branch_count_8w",
+    "proposed_credit_limit",
+    "customer_age",
+    "source"
+  ],
+  "explanation": "TreeSHAP tree_path_dependent; RF raw class-one output equals probability",
+  "started_timestamp_local": "2026-11-01T22:44:04+0200"
+}

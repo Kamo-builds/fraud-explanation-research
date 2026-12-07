@@ -1,0 +1,12 @@
+{
+  "initial_load_exceptions": 0,
+  "score_and_explain_exceptions": 0,
+  "displayed_metrics": [
+    [
+      "Model score",
+      "0.1648"
+    ]
+  ],
+  "scope": "Initial interface load and first reference example score-and-explain path. Not an exhaustive UI or usability test.",
+  "app_sha256": "5b4704e65aaed4632c93297c1ba7ac88ed694aeb5944b1f47d596d7d34ecbe6b"
+}

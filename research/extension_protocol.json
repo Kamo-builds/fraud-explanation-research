@@ -1,0 +1,14 @@
+{
+ "created_date": "2026-11-06",
+ "status": "Exploratory extension specified after the original findings were known and before executing these additional checks",
+ "original_protocol_unchanged": true,
+ "direction_repetitions": 10,
+ "direction_seed_base": 202611060,
+ "additional_forest_seeds": [20261102, 20261103],
+ "model_fit_design": "Same 150000 training rows and hyperparameters; vary forest random state only; reselect threshold on original validation set for each fit",
+ "model_audit_design": "Same primary eligible sources, observed neighbours and first extension generated neighbour set across all three forests",
+ "reference_sizes": [15000, 30000, 60000],
+ "reference_design": "15000 subset of original 30000; add 30000 other original training-sample rows for 60000; frozen original primary radius and distance scales; same 400 audit sources",
+ "summaries": "Report every repetition, class-specific means, ranges and coverage; no selection of best seed and no new confirmatory p-values",
+ "scope": "No second dataset, full-feature model, new explainer or human study; these remain limitations"
+}

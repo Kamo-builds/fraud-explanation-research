@@ -1,0 +1,140 @@
+[
+  {
+    "radius_id": 0,
+    "label": 0,
+    "sources": 200,
+    "observed_eligible": 14,
+    "independent_only_eligible": 200,
+    "paired_eligible": 14,
+    "paired_coverage": 0.07,
+    "mean_difference": -0.033443614606084394,
+    "median_difference": -0.022293536582904738,
+    "ci95": [
+      -0.08944279884956237,
+      0.014550703370068457
+    ],
+    "mean_observed_l1": 0.2477139746103962,
+    "mean_independent_l1": 0.21427036000431182,
+    "mean_observed_score_change": 0.17062023847314456,
+    "mean_independent_score_change": 0.13684816692705973,
+    "mean_observed_distance": 0.5757608966230864,
+    "mean_independent_distance": 0.5660530792714942,
+    "mean_observed_jaccard": 0.807142857142857,
+    "mean_independent_jaccard": 0.7957142857142857
+  },
+  {
+    "radius_id": 0,
+    "label": 1,
+    "sources": 200,
+    "observed_eligible": 8,
+    "independent_only_eligible": 200,
+    "paired_eligible": 8,
+    "paired_coverage": 0.04,
+    "mean_difference": 0.02890998156815045,
+    "median_difference": 0.0018713017022129463,
+    "ci95": [
+      -0.032618279898160914,
+      0.1091475163391346
+    ],
+    "mean_observed_l1": 0.36269121892105305,
+    "mean_independent_l1": 0.3916012004892035,
+    "mean_observed_score_change": 0.2867637639690632,
+    "mean_independent_score_change": 0.32062096844896737,
+    "mean_observed_distance": 0.6221668081644329,
+    "mean_independent_distance": 0.6125270785477823,
+    "mean_observed_jaccard": 0.7225,
+    "mean_independent_jaccard": 0.655
+  },
+  {
+    "radius_id": 1,
+    "label": 0,
+    "sources": 200,
+    "observed_eligible": 45,
+    "independent_only_eligible": 200,
+    "paired_eligible": 45,
+    "paired_coverage": 0.225,
+    "mean_difference": -0.037136704484230336,
+    "median_difference": -0.017755952907277328,
+    "ci95": [
+      -0.07069483418909749,
+      -0.003730749358995721
+    ],
+    "mean_observed_l1": 0.23236630094175245,
+    "mean_independent_l1": 0.19522959645752205,
+    "mean_observed_score_change": 0.13091013367475773,
+    "mean_independent_score_change": 0.10197824950056131,
+    "mean_observed_distance": 0.7894690109698013,
+    "mean_independent_distance": 0.7788491125133311,
+    "mean_observed_jaccard": 0.7328888888888887,
+    "mean_independent_jaccard": 0.7768888888888887
+  },
+  {
+    "radius_id": 1,
+    "label": 1,
+    "sources": 200,
+    "observed_eligible": 29,
+    "independent_only_eligible": 200,
+    "paired_eligible": 29,
+    "paired_coverage": 0.145,
+    "mean_difference": 0.02462163301090845,
+    "median_difference": 0.002761244056056364,
+    "ci95": [
+      -0.03325837596284501,
+      0.0897769383388479
+    ],
+    "mean_observed_l1": 0.24984719661952576,
+    "mean_independent_l1": 0.2744688296304342,
+    "mean_observed_score_change": 0.15777953981005538,
+    "mean_independent_score_change": 0.19515752939593725,
+    "mean_observed_distance": 0.7895112529791258,
+    "mean_independent_distance": 0.7770023499420304,
+    "mean_observed_jaccard": 0.6979310344827587,
+    "mean_independent_jaccard": 0.6793103448275862
+  },
+  {
+    "radius_id": 2,
+    "label": 0,
+    "sources": 200,
+    "observed_eligible": 109,
+    "independent_only_eligible": 200,
+    "paired_eligible": 109,
+    "paired_coverage": 0.545,
+    "mean_difference": -0.013689791710459918,
+    "median_difference": 0.008970871314191428,
+    "ci95": [
+      -0.03821204659517695,
+      0.008514373153381237
+    ],
+    "mean_observed_l1": 0.23265545922287773,
+    "mean_independent_l1": 0.21896566751241797,
+    "mean_observed_score_change": 0.1216402346877426,
+    "mean_independent_score_change": 0.11687204969986319,
+    "mean_observed_distance": 0.9996755990236444,
+    "mean_independent_distance": 0.9883632248122277,
+    "mean_observed_jaccard": 0.6959633027522936,
+    "mean_independent_jaccard": 0.7088073394495413
+  },
+  {
+    "radius_id": 2,
+    "label": 1,
+    "sources": 200,
+    "observed_eligible": 84,
+    "independent_only_eligible": 200,
+    "paired_eligible": 84,
+    "paired_coverage": 0.42,
+    "mean_difference": 0.0190929904277821,
+    "median_difference": 0.009856891485423847,
+    "ci95": [
+      -0.012526587932825073,
+      0.04847072107333598
+    ],
+    "mean_observed_l1": 0.2781160240806704,
+    "mean_independent_l1": 0.2972090145084526,
+    "mean_observed_score_change": 0.1618848612992766,
+    "mean_independent_score_change": 0.18236487456354902,
+    "mean_observed_distance": 1.0390063314185782,
+    "mean_independent_distance": 1.028856291301507,
+    "mean_observed_jaccard": 0.6528571428571429,
+    "mean_independent_jaccard": 0.6442857142857144
+  }
+]
