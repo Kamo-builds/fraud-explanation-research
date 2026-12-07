@@ -8,8 +8,11 @@ This project has Python logistic regression and random forest experiments and as
 
 ## Explore further
 
-- [Mini-dissertation](Mini%20Dissertation.pdf)
-- [Research article](PASTE-THE-ARTICLE-LINK-HERE)
+### Research documents
+- [Mini-dissertation](<Mini Dissertation.pdf>)
+- [Research article](<ITRPA3-34 - Article - PS.2023.P4V6F9.pdf>)
+
+### Code and results
 - [Start-up and running instructions](START_HERE.md)
 - [Project research details](research/README.md)
 - [Experiment results](research/results)
