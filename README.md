@@ -8,6 +8,8 @@ This project has Python logistic regression and random forest experiments and as
 
 ## Explore further
 
+- [Mini-dissertation](Mini%20Dissertation.pdf)
+- [Research article](PASTE-THE-ARTICLE-LINK-HERE)
 - [Start-up and running instructions](START_HERE.md)
 - [Project research details](research/README.md)
 - [Experiment results](research/results)
@@ -24,10 +26,3 @@ Whilst the original data is not provided, you can download it from the link belo
 Install the project’s dependencies and run the experiments as detailed in START_HERE.md. Before the Streamlit application can be run, its required bundle must first be rebuilt on your local machine.
 
 Please note that this is a research prototype and is not a live fraud detection application.
-
-- [Mini-dissertation](Mini%20Dissertation.pdf)
-- [Research article](PASTE-THE-ARTICLE-LINK-HERE)
-- [Start-up and running instructions](START_HERE.md)
-- [Project research details](research/README.md)
-- [Experiment results](research/results)
-- [Streamlit application code](research/app.py)
